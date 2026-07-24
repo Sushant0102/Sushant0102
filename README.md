@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Salesforce <br>👯 I’m looking to collaborate on  <br>🤝 I’m looking for help with Jobs and Interships<br>🌱 I’m currently learning Langchain ,RAG ,<br>💬 Ask me about Python, OpenAI , Javascript, <br>⚡ Fun fact : I have curiosity to learn new things 
+🔭 I’m currently working on Agentic AI <br>👯 I’m AI & QA Automation Engineer   <br>🤝 I’m looking for help with Jobs and Interships<br>🌱 I have strong knowledge in java, Selenium, Langchain ,RAG ,Playwright <br>💬 Ask me about Python, OpenAI , Javascript, <br>⚡ Fun fact : I have curiosity to learn new things 
 
 
 ## 🌐 Socials:
